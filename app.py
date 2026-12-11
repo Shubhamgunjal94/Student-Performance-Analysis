@@ -215,7 +215,7 @@ with st.sidebar:
         st.session_state.user = None
         st.rerun()
     st.divider()
-    st.caption("All Copyrights Reserved")
+    st.caption("© All Copyrights Reserved")
 
 st.markdown('<div class="hero"><h1>Student Performance Analysis</h1><p>Manage student information, understand performance patterns and generate reports.</p></div>', unsafe_allow_html=True)
 df = read_students()
