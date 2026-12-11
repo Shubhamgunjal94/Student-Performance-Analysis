@@ -209,13 +209,13 @@ with st.sidebar:
     st.markdown("## 🎓 Department Of Technology")
     st.caption("College management portal")
     st.write(f"Signed in: **{user['username']}**")
-    st.caption(f"Role: Shubham & Khubeb")
+    st.caption(f"Admin: Shubham & Khubeb")
     page = st.radio("NAVIGATION", ["Dashboard","Student Records","Performance Analysis","ML Prediction","PDF Reports","Account & Users"])
     if st.button("Sign out", use_container_width=True):
         st.session_state.user = None
         st.rerun()
     st.divider()
-    st.caption("Database: local SQLite file")
+    st.caption("All Copyrights Reserved")
 
 st.markdown('<div class="hero"><h1>Student Performance Analysis</h1><p>Manage student information, understand performance patterns and generate reports.</p></div>', unsafe_allow_html=True)
 df = read_students()
