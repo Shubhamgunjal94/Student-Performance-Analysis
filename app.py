@@ -61,10 +61,10 @@ def init_db():
         # Create the demo admin account only if no users exist.
         count = con.execute("SELECT COUNT(*) FROM users").fetchone()[0]
         if count == 0:
-            salt, digest = hash_pw("Demo@123")
+            salt, digest = hash_pw("Admin@123")
             con.execute(
                 "INSERT INTO users(username,salt,password_hash,role) VALUES(?,?,?,'Admin')",
-                ("Demo", salt, digest)
+                ("admin", salt, digest)
             )
 
         # Load the CSV from the same folder as app.py.
@@ -197,7 +197,7 @@ def login_screen():
                 else:
                     st.error("Incorrect username or password.")
     with right:
-        st.info("**First-time demo login**\n\nUsername: `admin`\n\nPassword: `Admin@123`\n\nAfter signing in, create a personal admin password and teacher accounts. Change the demo password before using any real information.")
+        st.info("**First-time demo login**\n\nUsername: `Demo`\n\nPassword: `Demo@123`\n\nAfter signing in, create a personal admin password and teacher accounts. Change the demo password before using any real information.")
         st.caption("This application runs locally on your computer. It is a student project prototype, not a hardened production identity system.")
 
 if not st.session_state.user:
