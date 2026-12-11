@@ -61,10 +61,10 @@ def init_db():
         # Create the demo admin account only if no users exist.
         count = con.execute("SELECT COUNT(*) FROM users").fetchone()[0]
         if count == 0:
-            salt, digest = hash_pw("Admin@123")
+            salt, digest = hash_pw("Demo@123")
             con.execute(
                 "INSERT INTO users(username,salt,password_hash,role) VALUES(?,?,?,'Admin')",
-                ("admin", salt, digest)
+                ("Demo", salt, digest)
             )
 
         # Load the CSV from the same folder as app.py.
