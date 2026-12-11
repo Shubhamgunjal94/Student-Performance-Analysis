@@ -178,10 +178,10 @@ if "user" not in st.session_state:
     st.session_state.user = None
 
 def login_screen():
-    st.markdown('<div class="hero"><h1>🎓 EduTrack College Portal</h1><p>Student performance, academic insights and reporting — in one place.</p></div>', unsafe_allow_html=True)
+    st.markdown('<div class="hero"><h1>🎓 Department Of Technology</h1><p>Student performance, academic insights and reporting — in one place.</p></div>', unsafe_allow_html=True)
     left, right = st.columns([1.05, .95], gap="large")
     with left:
-        st.subheader("Welcome back")
+        st.subheader("Welcome...")
         st.write("Sign in to manage student records and view academic performance.")
         with st.form("login_form"):
             username = st.text_input("Username")
@@ -206,10 +206,10 @@ if not st.session_state.user:
 
 user = st.session_state.user
 with st.sidebar:
-    st.markdown("## 🎓 EduTrack")
+    st.markdown("## 🎓 Department Of Technology")
     st.caption("College management portal")
     st.write(f"Signed in: **{user['username']}**")
-    st.caption(f"Role: {user['role']}")
+    st.caption(f"Role: Shubham & Khubeb")
     page = st.radio("NAVIGATION", ["Dashboard","Student Records","Performance Analysis","ML Prediction","PDF Reports","Account & Users"])
     if st.button("Sign out", use_container_width=True):
         st.session_state.user = None
