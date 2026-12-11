@@ -18,7 +18,7 @@ from reportlab.lib.styles import getSampleStyleSheet
 DB = Path(__file__).parent / "edutrack.db"
 FEATURES = ["study_hours_per_day","attendance_percentage","assignment_average","internal_marks","previous_score","sleep_hours","extracurricular_activities"]
 NUMERIC = FEATURES[:-1]
-st.set_page_config(page_title="EduTrack College Portal", page_icon="🎓", layout="wide")
+st.set_page_config(page_title="SPPU DOT", page_icon="🎓", layout="wide")
 
 st.markdown("""
 <style>
